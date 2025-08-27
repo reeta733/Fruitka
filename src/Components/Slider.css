@@ -1,0 +1,42 @@
+.hero-area {
+    position: relative;
+  }
+  
+  .carousel-slide-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+  }
+  
+  .carousel-text {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 8px;
+  }
+  
+  .carousel-text .subtitle {
+    font-size: 18px;
+    color: #ffcc00;
+    margin-bottom: 10px;
+  }
+  
+  .carousel-text h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+  
+  .boxed-btn {
+    background-color: orange;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+  
+  .boxed-btn:hover {
+    background-color: darkorange;
+  }
+  

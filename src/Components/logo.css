@@ -1,0 +1,119 @@
+.single-logo-item {
+    text-align: center;
+    padding: 10px;
+  }
+  
+  .single-logo-item img {
+    max-width: 100%;
+    height: auto;
+  }
+
+
+
+  
+
+.testimonial-section {
+  margin-top: 150px;
+  margin-bottom: 150px;
+}
+
+.single-testimonial-slider {
+  padding: 20px;
+}
+
+.client-avater img {
+  border-radius: 50%;
+  max-width: 100px;
+  margin: 0 auto 20px;
+}
+
+.client-meta h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.client-meta .testimonial-body {
+  font-style: italic;
+}
+
+.shop-banner {
+  text-align: center;
+  background-color: #f9f9f9;
+  padding: 50px 0;
+}
+
+.shop-banner .orange-text {
+  color: orange;
+  font-weight: bold;
+}
+
+.sale-percent {
+  font-size: 50px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.cart-btn {
+  background-color: orange;
+  color: #fff;
+  padding: 10px 20px;
+  text-transform: uppercase;
+}
+
+  
+.testimonial-section {
+  margin-top: 150px;
+  margin-bottom: 150px;
+}
+
+.single-testimonial-slider {
+  padding: 20px;
+}
+
+.client-avater img {
+  border-radius: 50%;
+  max-width: 100px;
+  margin: 0 auto 20px;
+}
+
+.client-meta h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.client-meta .testimonial-body {
+  font-style: italic;
+}
+
+.shop-banner {
+  text-align: center;
+  background-color: #f9f9f9;
+  padding: 50px 0;
+}
+
+.shop-banner .orange-text {
+  color: orange;
+  font-weight: bold;
+}
+
+.sale-percent {
+  font-size: 50px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.cart-btn {
+  background-color: orange;
+  color: #fff;
+  padding: 10px 20px;
+  text-transform: uppercase;
+}
+
+.logo-carousel-section {
+  margin-top: 50px;
+}
+
+.single-logo-item img {
+  max-width: 100px;
+  margin: 0 auto;
+}
